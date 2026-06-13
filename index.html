@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Vibes</title>
+    <link href="style.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="app-container dark">
+        <header class="header">
+            <input type="text" class="search-bar" placeholder="Search for songs, artists, or albums...">
+          
+                <button id="themeToggle" onclick="toggleTheme()" class="themeBtn">
+                    🌙 Dark
+                </button>
+          
+
+        </header>
+        <nav class="sidebar">
+            <h3 class="logo">♪Vibes</h3>
+            <div class="nav-section">
+                <div class="nav-title">Discover</div>
+                <a href="/index.html">
+                    <div class="nav-item active">
+                        <span class="nav-icon">🏠</span>
+                        <span>Home</span>
+                    </div>
+                </a>
+                <div class="nav-item">
+                    <span class="nav-icon">🎵</span>
+                    <span>Browse</span>
+                </div>
+            </div>
+            <div class="nav-section">
+                <div class="nav-title">My Library</div>
+                <a href="/favourite.html">
+                    <div class="nav-item">
+                        <span class="nav-icon">❤️</span>
+                        <span>Favorites</span>
+                    </div>
+                </a>
+                <div class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span>Recently Played</span>
+                </div>
+                <div class="nav-item">
+                    <span class="nav-icon">🎤</span>
+                    <span>Artists</span>
+                </div>
+            </div>
+            <div class="nav-section">
+                <div class="nav-title">My Playlists</div>
+                <div class="playlist-container" id="playlist-container">
+
+                </div>
+
+                <button class="new-playlist" onclick="openPlaylistModal()">
+                    <span class="nav-icon">➕
+                    </span>
+                    <span> New Playlist</span>
+                </button>
+
+            </div>
+        </nav>
+
+        <main class="main-container">
+
+            <div class="content-area">
+                <section id="home" class="content-section active">
+                    <div class="filter-section">
+                        <h2 class="section-title">All Songs</h2>
+
+
+                        <select class="filter-dropdown" id="genres">
+
+                        </select>
+                    </div>
+
+                    <div class="song-grid" id="songs">
+
+
+                    </div>
+
+
+                </section>
+            </div>
+        </main>
+
+    </div>
+
+    <div class="create-playlist-modal" id="playlistModal">
+
+        <div class="modal-content">
+            <span class="close-btn" onclick="closePlaylistModal()">&times;</span>
+
+            <h2>Create New Playlist</h2>
+
+            <input placeholder="Enter playlist name" id="playlistNameInput" />
+            <input placeholder="Enter an optional descrption " id="playlistDescInput" />
+            <div class="modal-actions">
+                <button class="btn cancel" onclick="closePlaylistModal()">Cancel</button>
+                <button class="btn save" onclick="savePlaylist()">Save</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script src="theme.js"></script>
+</body>
+
+</html>

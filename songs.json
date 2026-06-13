@@ -1,0 +1,153 @@
+[
+    {
+        "id": 1,
+        "title": "Attention",
+        "file": "songs/Attention_Charlie-Puth.mp3",
+        "image": "https://cdn.imweb.me/thumbnail/20240129/666dc22df67ea.jpeg",
+        "artist": "Charlie Puth",
+        "duration": "3:28",
+        "liked": false,
+        "album_id": "1"
+    },
+    {
+        "id": 2,
+        "title": "Love the way you lie",
+        "file": "/songs/rihanna-love-the-way-you-lie.mp3",
+        "image": "https://live.staticflickr.com/4139/4790203826_cf05de1d5e_z.jpg",
+        "artist": "Rihanna",
+        "duration": "4:23",
+        "liked": false,
+        "album_id": "2"
+    },
+    {
+        "id": 3,
+        "title": "Faded",
+        "file": "/songs/alan-walker-faded.mp3",
+        "image": "https://m.media-amazon.com/images/M/MV5BYjQ5NTU0MjctZWFhMC00M2VjLWJhMWUtYWRhYjNkNWE3NmUwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        "artist": "Alan-walker",
+        "duration": "3:32",
+        "liked": false,
+        "album_id": "3"
+    },
+    {
+        "id": 4,
+        "title": "See you again",
+        "file": "/songs/charlie-puth-see-you-again.mp3",
+        "image": "https://i.ytimg.com/vi/9Si5MQbAIwM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDs2TB6KIjjBNMfqjdxal0VtVGC0Q",
+        "artist": "Charlie Puth",
+        "duration": "4:33",
+        "liked": false,
+        "album_id": "2"
+    },
+    {
+        "id": 5,
+        "title": "Perfect",
+        "file": "/songs/Ed-Sheeran_Perfect.mp3",
+        "image": "https://www.harp-school.com/wp-content/uploads/2023/02/ed-sheeran-perfect-harp-sheet-music.jpg",
+        "artist": "Ed Sheeran",
+        "duration": "4:23",
+        "liked": false,
+        "album_id": "3"
+    },
+    {
+        "id": 6,
+        "title": "Believer",
+        "file": "/songs/Imagine_Dragons_Believer.mp3",
+        "image": "https://i.ytimg.com/vi/p_66uEg7OzE/sddefault.jpg",
+        "artist": "Imagine Dragons",
+        "duration": "3:36",
+        "liked": false,
+        "album_id": "4"
+    },
+    {
+        "id": 7,
+        "title": "Sorry",
+        "file": "/songs/Justin_Bieber_Sorry.mp3",
+        "image": "https://i.ytimg.com/vi/QSKybLsqy6E/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLD4pwrWBvp8BL5JUHBYGxi0uoe9NA",
+        "artist": "Justin Bieber",
+        "duration": "3:18",
+        "liked": false,
+        "album_id": "4"
+    },
+    {
+        "id": 8,
+        "title": "Roar",
+        "file": "/songs/Katy_Perry_Roar.mp3",
+        "image": "https://cdn.slidesharecdn.com/ss_thumbnails/roar-140605033330-phpapp02-thumbnail.jpg?width=640&height=640&fit=bounds",
+        "artist": "Katy Perry",
+        "duration": "4:29",
+        "liked": false,
+        "album_id": "2"
+    },
+    {
+        "id": 9,
+        "title": "Back to friends",
+        "file": "/songs/Lauren_Spencer-Smith_Back_To_Friends_.mp3",
+        "image": "https://i.ytimg.com/vi/sF0BX5ECsKE/sddefault.jpg",
+        "artist": "Sombr",
+        "duration": "3:44",
+        "liked": false,
+        "album_id": "4"
+    },
+    {
+        "id": 10,
+        "title": "Let me down slowly",
+        "file": "/songs/Let-Me-Down-Slowly -lec-Benjamin.mp3",
+        "image": "https://i1.sndcdn.com/artworks-sCCOGk34xlHWeRNN-PBAgKQ-t500x500.jpg",
+        "artist": "Alec Benjamin",
+        "duration": "2:49",
+        "liked": false,
+        "album_id": "1"
+    },
+   
+    {
+        "id": 12,
+        "title": "Sugar",
+        "file": "/songs/Maroon_5_Sugar.mp3",
+        "image": "https://i.ytimg.com/vi/Wbvq33y0tbU/sddefault.jpg",
+        "artist": "Maroon-5",
+        "duration": "5:01",
+        "liked": false,
+        "album_id": "1"
+    },
+    {
+        "id": 13,
+        "title": "On my way",
+        "file": "/songs/On_My_Way_Alan_Walker.mp3",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIZlIxpB2iqID9s9-d6xDR0qfTjIJm_gtADRR2qvZwbFKvmt7wR4wao9C4fLblxRyQgwi-ogExK6jIoxmbDTNk2O6lGfUlkL0QWUROhsYuhKHaSjdBvyUyqBqMjBnB1JJZ7yIgzjx9E6Y/w600-h315-p-k-no-nu/On+My+Way.jpg",
+        "artist": "Alan Walker, Sabrina Carpenter and Farruko",
+        "duration": "3:13",
+        "liked": false,
+        "album_id": "4"
+    },
+    {
+        "id": 14,
+        "title": "Closer",
+        "file": "/songs/Closer.mp3",
+        "image": "https://i.scdn.co/image/ab67616d0000b273a0ff807fe198b4ca6b44b511",
+        "artist": "The Chainsmokers",
+        "duration": "4:05",
+        "liked": false,
+        "album_id": "3"
+    },
+    {
+        "id": 16,
+        "title": "We don't talk anymore",
+        "file": "/songs/charlie-puth-we-don-t-talk-anymore.mp3",
+        "image": "https://i1.sndcdn.com/artworks-000161743125-btr88v-t1080x1080.jpg",
+        "artist": "Charlie Puth",
+        "duration": "3:38",
+        "liked": false,
+        "album_id": "1"
+    },
+    {
+        "id": 15,
+        "title": "Sugar & Brownie",
+        "file": "/songs/Sugar-And-Brownies.mp3",
+        "image": "https://i.ytimg.com/vi/C_-jY6nb3uI/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAgAVyjmZ3uzWDUOPsoK4vtt7vYqw",
+        "artist": "Dharia",
+        "duration": "3:31",
+        "liked": false,
+        "album_id": "4"
+    }
+]

@@ -1,0 +1,29 @@
+:root {
+    --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    --sidebar-bg: rgba(255, 255, 255, 0.8);
+    --main-bg: rgba(255, 255, 255, 0.6);
+    --header-bg: rgba(255, 255, 255, 0.5);
+
+    --text-primary: #222;
+    --text-secondary: #555;
+
+    --card-bg: rgba(255, 255, 255, 0.8);
+    --border-color: rgba(0, 0, 0, 0.1);
+
+    --input-bg: rgba(255, 255, 255, 0.8);
+}
+
+body.dark {
+    --bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --sidebar-bg: rgba(0, 0, 0, 0.3);
+    --main-bg: rgba(255, 255, 255, 0.05);
+    --header-bg: rgba(0, 0, 0, 0.1);
+
+    --text-primary: #fff;
+    --text-secondary: rgba(255, 255, 255, 0.7);
+
+    --card-bg: rgba(255, 255, 255, 0.1);
+    --border-color: rgba(255, 255, 255, 0.1);
+
+    --input-bg: rgba(255, 255, 255, 0.1);
+}

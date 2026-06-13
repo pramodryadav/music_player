@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Vibes</title>
+    <link href="style.css" rel="stylesheet">
+    <link href="genre.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="header">
+            <input type="text" class="search-bar" placeholder="Search for songs, artists, or albums...">
+            <button id="themeToggle" onclick="toggleTheme()" class="themeBtn">
+            🌙 Dark
+        </button>
+        </header>
+        <nav class="sidebar">
+            <h3 class="logo">♪Vibes</h3>
+            <div class="nav-section">
+                <div class="nav-title">Discover</div>
+                <a href="/index.html">
+                    <div class="nav-item active">
+                        <span class="nav-icon">🏠</span>
+                        Home
+                    </div>
+                </a>
+                <div class="nav-item">
+                    <span class="nav-icon">🎵</span>
+                    <span>Browse</span>
+                </div>
+            </div>
+            <div class="nav-section">
+                <div class="nav-title">My Library</div>
+                <a href="/favourite.html">
+                    <div class="nav-item">
+                        <span class="nav-icon">❤️</span>
+                        <span>Favorites</span>
+                    </div>
+                </a>
+                <div class="nav-item">
+                    <span class="nav-icon">⏰</span>
+                    <span>Recently Played</span>
+                </div>
+                <div class="nav-item">
+                    <span class="nav-icon">🎤</span>
+                    <span>Artists</span>
+                </div>
+            </div>
+            <div class="nav-section">
+                <div class="nav-title">My Playlists</div>
+
+                <div class="playlist-container" id="playlist-container">
+
+                </div>
+
+                <button class="new-playlist" onclick="openPlaylistModal()">
+                    <span class="nav-icon">➕
+                    </span>
+                    <span> New Playlist</span>
+                </button>
+
+            </div>
+        </nav>
+
+        <main class="main-container">
+
+            <section id="album-data" class="album-data-container">
+                <div class="album-header">
+                    <div class="album-bg"></div>
+                    <div class="album-bg-img"></div>
+                    <div class="album-detail-container" id="album-info">
+
+                    </div>
+                </div>
+                <div class="album-song-list-container">
+                    <div class="song-list-bg"></div>
+                    <div class="song-header">
+                        <div class="song-actions">
+                            <button id="headerBtn" class="action-btn">
+                                <svg class="play" xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24">
+                                    <path fill="#fff" d="M8 5v14l11-7z" />
+                                </svg>
+                                <svg class="pause hidden" xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                    viewBox="0 0 24 24">
+                                    <path fill="#fff" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+                                </svg>
+                            </button>
+
+
+
+                            <svg data-encore-id="icon" role="img" aria-hidden="true" viewBox="0 0 16 16" width="22"
+                                height="22">
+                                <path fill="#fff"
+                                    d="M13.151.922a.75.75 0 1 0-1.06 1.06L13.109 3H11.16a3.75 3.75 0 0 0-2.873 1.34l-6.173 7.356A2.25 2.25 0 0 1 .39 12.5H0V14h.391a3.75 3.75 0 0 0 2.873-1.34l6.173-7.356a2.25 2.25 0 0 1 1.724-.804h1.947l-1.017 1.018a.75.75 0 0 0 1.06 1.06L15.98 3.75zM.391 3.5H0V2h.391c1.109 0 2.16.49 2.873 1.34L4.89 5.277l-.979 1.167-1.796-2.14A2.25 2.25 0 0 0 .39 3.5z">
+                                </path>
+                                <path fill="#fff"
+                                    d="m7.5 10.723.98-1.167.957 1.14a2.25 2.25 0 0 0 1.724.804h1.947l-1.017-1.018a.75.75 0 1 1 1.06-1.06l2.829 2.828-2.829 2.828a.75.75 0 1 1-1.06-1.06L13.109 13H11.16a3.75 3.75 0 0 1-2.873-1.34l-.787-.938z">
+                                </path>
+                            </svg>
+
+
+                        </div>
+
+                        <div class="song-list-grid">
+                            <div><span>#</span></div>
+                            <div><span>Title</span></div>
+                            <div><span>Artists</span></div>
+                            <div><span>Duration</span></div>
+                        </div>
+                    </div>
+
+                    <div id="album-song-list">
+
+                    </div>
+                </div>
+
+            </section>
+
+
+        </main>
+        <footer>
+            <div class="music-player">
+                <div class="song-info">
+                    <div class="footer-song-img-container">
+                        <img class="footer-song-img" src="" alt="">
+                    </div>
+
+                    <div class="song-name-artist">
+                        <p class="song-name"></p>
+                        <p class="song-artists"></p>
+                    </div>
+                    <svg id="footer-like-icon" class="footer-like-icon" aria-hidden="true" viewBox="0 0 24 24"
+                        width="24" height="24">
+                        <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round"
+                            d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 1 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                    </svg>
+
+                </div>
+
+                <div class="player-control">
+                    <div class="control-btns">
+                        <button class="footerBtn shuffle">
+                            <svg data-encore-id="icon" role="img" aria-hidden="true" viewBox="0 0 16 16" width="22"
+                                height="22">
+                                <path fill="currentColor"
+                                    d="M13.151.922a.75.75 0 1 0-1.06 1.06L13.109 3H11.16a3.75 3.75 0 0 0-2.873 1.34l-6.173 7.356A2.25 2.25 0 0 1 .39 12.5H0V14h.391a3.75 3.75 0 0 0 2.873-1.34l6.173-7.356a2.25 2.25 0 0 1 1.724-.804h1.947l-1.017 1.018a.75.75 0 0 0 1.06 1.06L15.98 3.75zM.391 3.5H0V2h.391c1.109 0 2.16.49 2.873 1.34L4.89 5.277l-.979 1.167-1.796-2.14A2.25 2.25 0 0 0 .39 3.5z">
+                                </path>
+                                <path fill="currentColor"
+                                    d="m7.5 10.723.98-1.167.957 1.14a2.25 2.25 0 0 0 1.724.804h1.947l-1.017-1.018a.75.75 0 1 1 1.06-1.06l2.829 2.828-2.829 2.828a.75.75 0 1 1-1.06-1.06L13.109 13H11.16a3.75 3.75 0 0 1-2.873-1.34l-.787-.938z">
+                                </path>
+                            </svg>
+                        </button>
+                        <button class="footerBtn pre">
+                            <svg data-encore-id="icon" role="img" aria-hidden="true" viewBox="0 0 16 16" width="22"
+                                height="22">
+                                <path fill="currentColor"
+                                    d="M3.3 1a.7.7 0 0 1 .7.7v5.15l9.95-5.744a.7.7 0 0 1 1.05.606v12.575a.7.7 0 0 1-1.05.607L4 9.149V14.3a.7.7 0 0 1-.7.7H1.7a.7.7 0 0 1-.7-.7V1.7a.7.7 0 0 1 .7-.7z">
+                                </path>
+                            </svg>
+                        </button>
+                        <button id="footerPlayBtn" class="footerBtn">
+
+                            <svg class="play" xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                viewBox="0 0 24 24">
+                                <path fill="currentColor" d="M8 5v14l11-7z" />
+                            </svg>
+                            <svg class="pause hidden" xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                viewBox="0 0 24 24">
+                                <path fill="currentColor" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+                            </svg>
+                        </button>
+
+                        <button class="footerBtn next">
+                            <svg data-encore-id="icon" role="img" aria-hidden="true" viewBox="0 0 16 16" width="22"
+                                height="22">
+                                <path fill="currentColor"
+                                    d="M12.7 1a.7.7 0 0 0-.7.7v5.15L2.05 1.107A.7.7 0 0 0 1 1.712v12.575a.7.7 0 0 0 1.05.607L12 9.149V14.3a.7.7 0 0 0 .7.7h1.6a.7.7 0 0 0 .7-.7V1.7a.7.7 0 0 0-.7-.7z">
+
+                                </path>
+
+                            </svg>
+                        </button>
+                        <button class="footerBtn repeat">
+                            <svg data-encore-id="icon" role="img" aria-hidden="true" viewBox="0 0 16 16" width="22"
+                                height="22">
+                                <path fill="currentColor"
+                                    d="M0 4.75A3.75 3.75 0 0 1 3.75 1h8.5A3.75 3.75 0 0 1 16 4.75v5a3.75 3.75 0 0 1-3.75 3.75H9.81l1.018 1.018a.75.75 0 1 1-1.06 1.06L6.939 12.75l2.829-2.828a.75.75 0 1 1 1.06 1.06L9.811 12h2.439a2.25 2.25 0 0 0 2.25-2.25v-5a2.25 2.25 0 0 0-2.25-2.25h-8.5A2.25 2.25 0 0 0 1.5 4.75v5A2.25 2.25 0 0 0 3.75 12H5v1.5H3.75A3.75 3.75 0 0 1 0 9.75z">
+                                </path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="progress-container">
+                        <span class="current-time"></span>
+                        <input type="range" id="progressBar" value="0" min="0" max="100">
+                        <span class="total-time"></span>
+                    </div>
+                    <div>
+
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div class="create-playlist-modal" id="createPlaylistModal">
+
+        <div class="modal-content">
+            <span class="close-btn" onclick="closePlaylistModal()">&times;</span>
+
+            <h2>Create New Playlist</h2>
+
+            <input placeholder="Enter playlist name" id="playlistNameInput" />
+            <input placeholder="Enter an optional descrption " id="playlistDescInput" />
+            <div class="modal-actions">
+                <button class="btn cancel" onclick="closePlaylistModal()">Cancel</button>
+                <button class="btn save" onclick="savePlaylist()">Save</button>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="songOptionsContainer" class="options-container  hidden">
+        <ul class="options">
+            <li class="songItem add-to-playlist" id="addToPlaylist">
+                <div class="songItem">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#fff"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="5" x2="12" y2="19" />
+                        <line x1="5" y1="12" x2="19" y2="12" />
+                    </svg>
+                    <span class="songItem-label">Add to playlist</span>
+                </div>
+
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-chevron-right-icon lucide-chevron-right">
+                    <path d="m9 18 6-6-6-6" />
+                </svg>
+            </li>
+
+
+        </ul>
+    </div>
+
+    <div id="playlistSubMenu" class="options-container hidden">
+        <ul class="options">
+
+        </ul>
+    </div>
+
+    <script src="genre.js"></script>
+    <script src="theme.js"></script>
+</body>
+
+</html>
